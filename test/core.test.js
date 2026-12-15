@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {addLine,setQuantity,total,filterProducts,newBouquet,setFlower,bouquetTotal} from '../src/core.js';
+// Synthetic test fixtures only; not catalog entries.
+const p={id:'test',title:'Тест',categories:['rozy'],available:true,variants:[{id:'a',label:'S',price:10000},{id:'b',label:'M',price:17000}]};
+test('variants have independent exact prices',()=>{let x=addLine([],p,'a',2);x=addLine(x,p,'b');assert.equal(total(x),37000);assert.equal(x.length,2)});
+test('same variant merges; zero removes',()=>{let x=addLine(addLine([],p,'a'),p,'a');assert.equal(x[0].quantity,2);assert.deepEqual(setQuantity(x,x[0].id,0),[])});
+test('reject invalid quantities and unavailable stock',()=>{assert.throws(()=>addLine([],p,'a',-1));assert.throws(()=>addLine([],{...p,available:false},'a'));assert.throws(()=>addLine([],p,'bad'))});
+test('category and case insensitive search',()=>{assert.equal(filterProducts([p],{category:'rozy',query:'ТЕСТ'}).length,1);assert.equal(filterProducts([p],{category:'zima'}).length,0)});
+test('bouquets independent and min count enforced',()=>{const f={id:'f',title:'Тестовый цветок',available:true,price:500,minimum:3};const b=newBouquet(1),c=newBouquet(2);assert.throws(()=>setFlower(b,f,2));const x=setFlower(b,f,3);assert.equal(total(x.items),1500);assert.equal(c.items.length,0);assert.equal(b.items.length,0);assert.equal(bouquetTotal(x,{assembled:null}),null);assert.equal(bouquetTotal(x,{assembled:100}),1600)});
+import {addBouquetLine,filterFlowers} from '../src/core.js';
+const f={id:'f',title:'Тестовый цветок',categories:['Розы'],available:true,price:500,minimum:3};
+test('flower category and query combine',()=>{assert.equal(filterFlowers([f],{category:'Розы',query:'ЦВЕТОК'}).length,1);assert.deepEqual(filterFlowers([f],{category:'Экзотика'}),[])});
+test('custom bouquet recalculates and merges identical compositions',()=>{const b=setFlower(newBouquet(1),f,3);let c=addBouquetLine([],b,[f],{assembled:100});c=addBouquetLine(c,b,[f],{assembled:100});assert.equal(c.length,1);assert.equal(c[0].quantity,2);assert.equal(total(c),3200)});
+test('unknown fees, missing flowers and empty compositions block cart',()=>{const b=setFlower(newBouquet(1),f,3);assert.throws(()=>addBouquetLine([],b,[f],{assembled:null}));assert.throws(()=>addBouquetLine([],b,[],{assembled:100}));assert.throws(()=>addBouquetLine([],newBouquet(1),[f],{assembled:100}));assert.throws(()=>addBouquetLine([],b,[{...f,available:false}],{assembled:100}))});
+test('different formats are distinct lines and removal preserves other items',()=>{const b=setFlower(newBouquet(1),f,3);let c=addBouquetLine([],b,[f],{assembled:100,loose:0});c=addBouquetLine(c,{...b,format:'loose'},[f],{assembled:100,loose:0});assert.equal(c.length,2);assert.equal(total(c),3100);assert.equal(total(setQuantity(c,c[0].id,0)),1500)});

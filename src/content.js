@@ -1,0 +1,33 @@
+// Approved local media only; no external image hotlinks or implicit permission.
+export const mediaPath = /^\/media\/[a-zA-Z0-9_-]+\.(?:png|jpe?g|webp|avif)$/i;
+export const gallerySlots = ['hands','loose','vase','box'];
+export const galleryLabels = {hands:'В руках',loose:'Охапка',vase:'В вазе',box:'В коробке'};
+export function mediaFor(data,id) {
+  const m=data.media?.find(x=>x.id===id);
+  return m&&m.approved===true&&typeof m.permission==='string'&&m.permission.trim()&&mediaPath.test(m.path)?m:null;
+}
+export function galleryFor(data,product) {
+  return gallerySlots.map(slot=>({slot,label:galleryLabels[slot],media:mediaFor(data,product.gallery?.[slot])}));
+}
+export function compositionFor(variant){return Array.isArray(variant?.composition)?variant.composition:[]}
+export function validateContent(data){
+  const errors=[];const issue=(path,msg)=>errors.push(`${path}: ${msg}`);
+  const ids=new Set(),paths=new Set();
+  for(const [i,m] of (data.media||[]).entries()){
+    const p=`media[${i}]`;
+    if(!m.id||ids.has(m.id))issue(p,'missing/duplicate id');ids.add(m.id);
+    if(!mediaPath.test(m.path||'')||paths.has(m.path))issue(p,'invalid/duplicate local path');paths.add(m.path);
+    if(m.approved!==true||typeof m.permission!=='string'||!m.permission.trim())issue(p,'explicit permission record required');
+    if(typeof m.alt!=='string'||!m.alt.trim())issue(p,'alt text required');
+  }
+  const check=(id,p)=>{if(id!=null&&!mediaFor(data,id))issue(p,'unapproved or unknown media');};
+  check(data.home?.heroMedia,'home.heroMedia');
+  for(const c of data.categories||[])check(c.media,'category '+c.id);
+  for(const f of data.flowers||[])check(f.media,'flower '+f.id);
+  for(const p of data.products||[]){
+    check(p.media,'product '+p.id);
+    for(const [slot,id] of Object.entries(p.gallery||{})){if(!gallerySlots.includes(slot))issue(p.id,'unknown gallery slot '+slot);check(id,p.id+'.'+slot)}
+    for(const v of p.variants||[])for(const item of compositionFor(v))if(typeof item.title!=='string'||!item.title.trim()||typeof item.amount!=='number'||!Number.isFinite(item.amount)||item.amount<=0||typeof item.unit!=='string'||!item.unit.trim())issue(p.id+'.'+v.id,'invalid composition item');
+  }
+  return errors;
+}

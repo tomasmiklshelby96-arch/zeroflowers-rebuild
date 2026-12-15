@@ -1,0 +1,139 @@
+{
+  "qa": true,
+  "categories": [
+    {
+      "id": "rozy",
+      "label": "Розы"
+    },
+    {
+      "id": "bukety",
+      "label": "Сборные букеты"
+    }
+  ],
+  "constructorCategories": [
+    "Розы",
+    "Экзотика"
+  ],
+  "formatFees": {
+    "assembled": 10000,
+    "loose": 0
+  },
+  "products": [
+    {
+      "id": "qa-1",
+      "title": "Тестовый товар A",
+      "categories": [
+        "rozy"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "s",
+          "label": "S",
+          "price": 100000,
+          "composition": [
+            {
+              "title": "Тестовый стебель A",
+              "amount": 3,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "m",
+          "label": "M",
+          "price": 160000,
+          "oldPrice": 180000,
+          "composition": [
+            {
+              "title": "Тестовый стебель A",
+              "amount": 7,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "l",
+          "label": "L",
+          "price": 220000,
+          "available": false
+        }
+      ],
+      "photoLabel": "Тестовый размер S"
+    },
+    {
+      "id": "qa-2",
+      "title": "Тестовый товар B",
+      "categories": [
+        "bukety"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "s",
+          "label": "S",
+          "price": 120000
+        }
+      ]
+    },
+    {
+      "id": "qa-3",
+      "title": "Тестовый товар C",
+      "categories": [
+        "rozy"
+      ],
+      "available": false,
+      "variants": [
+        {
+          "id": "s",
+          "label": "S",
+          "price": 90000
+        }
+      ]
+    }
+  ],
+  "flowers": [
+    {
+      "id": "qa-f1",
+      "title": "Тестовый цветок A",
+      "categories": [
+        "Розы"
+      ],
+      "price": 10000,
+      "minimum": 3,
+      "presets": [
+        3,
+        9,
+        15,
+        25
+      ],
+      "available": true
+    },
+    {
+      "id": "qa-f2",
+      "title": "Тестовый цветок B",
+      "categories": [
+        "Экзотика"
+      ],
+      "price": 20000,
+      "minimum": 1,
+      "presets": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "available": true
+    },
+    {
+      "id": "qa-f3",
+      "title": "Тестовый цветок C",
+      "categories": [
+        "Розы"
+      ],
+      "price": 15000,
+      "minimum": 3,
+      "available": false
+    }
+  ]
+}

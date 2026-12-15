@@ -1,0 +1,14 @@
+{
+  "name": "zeroflowers-rebuild",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "validate:content": "node scripts/validate-content.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,10 @@
+import {readFileSync as read, writeFileSync as write} from 'node:fs';
+const file=p=>read(new URL('../'+p,import.meta.url),'utf8');
+const data=JSON.parse(file('test/fixtures/qa-data.json'));
+let app=file('public/app.js').replace(/^import .*;\n/gm,'').replace(/const data=await fetch\([^\n]+/,'const data='+JSON.stringify(data)+';');
+app=app.replaceAll('location.pathname+location.search','route().pathname+route().search').replaceAll('location.pathname','route().pathname').replaceAll('location.search','route().search').replace('a.href=href;','a.href="#"+href;').replace("const prefix='rebuild:v2:'","const prefix='rebuild:preview:v1:'");
+app=app.replace(/render\(\);\s*$/,"addEventListener('hashchange',()=>{status.textContent='';render();window.scrollTo(0,0)});\nrender();");
+const modules=['src/core.js','src/content.js'].map(p=>file(p).replace(/^export /gm,'')).join('\n');
+let html=file('public/index.html').replace('<link rel="stylesheet" href="/styles.css"><script type="module" src="/app.js"></script>','<meta name="robots" content="noindex,nofollow"><style>'+file('public/styles.css')+'</style>').replace(/href="\//g,'href="#/').replace('Локальный стенд, без отправки данных.','Демонстрационный стенд, без отправки данных.');
+html=html.replace('</body>',`<script>\n'use strict';\nfunction route(){return new URL(location.hash.slice(1)||'/','https://preview.invalid')}\n${modules}\n${app}\n</script></body>`);
+write(new URL('../docs/index.html',import.meta.url),html);

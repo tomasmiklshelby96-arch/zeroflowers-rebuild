@@ -1,0 +1,45 @@
+{
+  "products": [],
+  "flowers": [],
+  "formatFees": {
+    "assembled": null,
+    "loose": null
+  },
+  "categories": [
+    {
+      "id": "zima",
+      "label": "Зима"
+    },
+    {
+      "id": "Mono",
+      "label": "Монобукеты"
+    },
+    {
+      "id": "bukety",
+      "label": "Сборные букеты"
+    },
+    {
+      "id": "rozy",
+      "label": "Розы"
+    },
+    {
+      "id": "hrizantema",
+      "label": "Хризантема"
+    },
+    {
+      "id": "ekzotika",
+      "label": "Экзотика"
+    }
+  ],
+  "constructorCategories": [
+    "Зима",
+    "Розы",
+    "Диантусы",
+    "Хризантемы",
+    "Гортензии",
+    "Зелень и ветки",
+    "Экзотика"
+  ],
+  "media": [],
+  "home": {}
+}
