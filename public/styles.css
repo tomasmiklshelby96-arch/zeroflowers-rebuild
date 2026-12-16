@@ -222,36 +222,28 @@ html{font-family:Inter,Arial,system-ui,sans-serif;color:var(--ink);background:#f
   }
 }
 
-/* Actual stone sidewall: reserve depth underneath the entire sculpted face, including the photograph. */
+/* Single continuous rounded stone: integrate the thickness into the lower bevel, not a second base. */
 .reference-hero{
   --stone-depth:15px;
   --stone-face-radius:48px;
-  padding:0 0 var(--stone-depth);
-  background:linear-gradient(180deg,#eeeae2 0%,#d9d4ca 91%,#c9c4b8 97%,#bdb7aa 100%);
+  padding:0;
+  background:radial-gradient(ellipse at 70% 22%,#fffdfa 0%,#f6f3ed 48%,#eae6de 100%);
   border-color:#d6d1c7;
   box-shadow:0 24px 36px -19px #5147384d,0 8px 12px -7px #51473835;
 }
-.reference-hero::before{
-  content:"";
-  position:absolute;
-  inset:0 0 var(--stone-depth);
-  z-index:-1;
-  border-radius:var(--stone-face-radius);
-  background:radial-gradient(ellipse at 70% 22%,#fffdfa 0%,#f6f3ed 48%,#eae6de 100%);
-  box-shadow:0 3px 4px #62584936;
-  pointer-events:none;
-}
+.reference-hero::before{content:none}
 .reference-hero::after{
-  inset:0 0 var(--stone-depth);
-  border-radius:var(--stone-face-radius);
-  box-shadow:inset 0 2px 3px #ffffffa6,inset 2px 0 5px #ffffff4a,inset -2px 0 5px #ffffff4a,inset 0 -7px 14px #423a2f21;
+  inset:0;
+  border-radius:inherit;
+  background:
+    linear-gradient(to top,rgba(190,184,171,.86) 0px,rgba(197,191,178,.60) calc(var(--stone-depth)*.35),rgba(202,196,185,.24) var(--stone-depth),transparent calc(var(--stone-depth)*2.2)),
+    linear-gradient(to bottom,rgba(255,255,255,.32),rgba(255,255,255,.09) 2%,transparent 6%),
+    linear-gradient(to right,rgba(255,255,255,.22),rgba(255,255,255,.055) 1.8%,transparent 5%),
+    linear-gradient(to left,rgba(255,255,255,.22),rgba(255,255,255,.055) 1.8%,transparent 5%);
+  box-shadow:inset 0 2px 3px #ffffffa6,inset 2px 0 5px #ffffff4a,inset -2px 0 5px #ffffff4a,inset 0 -3px 8px #423a2f15;
 }
-.reference-hero .hero-art{
-  border-radius:var(--stone-face-radius) 0 0 var(--stone-face-radius);
-}
-.reference-hero .hero-copy{
-  border-radius:0 var(--stone-face-radius) var(--stone-face-radius) 0;
-}
+.reference-hero .hero-art{border-radius:var(--stone-face-radius) 0 0 var(--stone-face-radius)}
+.reference-hero .hero-copy{border-radius:0 var(--stone-face-radius) var(--stone-face-radius) 0}
 @media(max-width:850px) and (min-width:701px){.reference-hero{--stone-face-radius:36px;--stone-depth:12px}}
 @media(max-width:700px){
   .reference-hero{--stone-face-radius:32px;--stone-depth:10px}
