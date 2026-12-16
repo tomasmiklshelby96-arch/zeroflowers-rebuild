@@ -14,6 +14,6 @@ const server=createServer(async(req,res)=>{
   const mime={png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',webp:'image/webp',avif:'image/avif'};
   const a=Object.hasOwn(assets,path)?assets[path]:mediaPath.test(path)&&allowedMedia.has(path)?[path.slice(1),mime[path.split('.').pop().toLowerCase()]]:null; const valid=routes.has(path)||/^\/products\/[\w-]+$/.test(path);
   if(!a&&!valid){res.writeHead(404);return res.end('Not found');}
-  try {const [file,type]=a||['index.html','text/html; charset=utf-8']; const data=await readFile(new URL(file,root));res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'self'; frame-ancestors 'none'; form-action 'none'"});res.end(data);}catch(e){res.writeHead(e.code==='ENOENT'?404:500);res.end(e.code==='ENOENT'?'Not found':'Internal error');}
+  try {const [file,type]=a||['index.html','text/html; charset=utf-8']; const data=await readFile(new URL(file,root));res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'self'; img-src 'self' https://zeroflowers.ru; frame-ancestors 'none'; form-action 'none'"});res.end(data);}catch(e){res.writeHead(e.code==='ENOENT'?404:500);res.end(e.code==='ENOENT'?'Not found':'Internal error');}
 });
 server.listen(Number(process.env.PORT||4173),'127.0.0.1',()=>console.log('Local only: http://127.0.0.1:'+server.address().port));
