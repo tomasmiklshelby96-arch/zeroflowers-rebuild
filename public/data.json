@@ -1,6 +1,390 @@
 {
-  "products": [],
-  "flowers": [],
+  "products": [
+    {
+      "id": "roza-mondial-belaya",
+      "title": "Роза Мондиаль Белая",
+      "categories": [
+        "Mono",
+        "rozy"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/roza-mondial-belaya",
+      "photoLabel": "На фото 25 шт",
+      "media": "mondial-hands",
+      "gallery": {
+        "hands": "mondial-hands",
+        "loose": "mondial-loose",
+        "vase": "mondial-vase",
+        "box": "mondial-box"
+      },
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 190000,
+          "composition": [
+            {
+              "title": "Роза Мондиаль Белая",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "label": "17",
+          "price": null
+        },
+        {
+          "id": "21",
+          "label": "21",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "29",
+          "label": "29",
+          "price": null
+        },
+        {
+          "id": "35",
+          "label": "35",
+          "price": null
+        },
+        {
+          "id": "45",
+          "label": "45",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "roza-kahala",
+      "title": "Роза Кахала",
+      "categories": [
+        "Mono",
+        "rozy"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/roza-kahala",
+      "photoLabel": "На фото 25 шт",
+      "media": "kahala-hands",
+      "gallery": {
+        "hands": "kahala-hands"
+      },
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 280000,
+          "composition": [
+            {
+              "title": "Роза Кахала",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": null
+        },
+        {
+          "id": "19",
+          "label": "19",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "31",
+          "label": "31",
+          "price": null
+        },
+        {
+          "id": "41",
+          "label": "41",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        },
+        {
+          "id": "75",
+          "label": "75",
+          "price": null
+        },
+        {
+          "id": "101",
+          "label": "101",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "roza-ekvador-miks",
+      "title": "Роза Эквадор микс",
+      "categories": [
+        "Mono",
+        "rozy"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/roza-ekvador-miks",
+      "photoLabel": "На фото 25 шт",
+      "media": "ecuador-hands",
+      "gallery": {
+        "hands": "ecuador-hands"
+      },
+      "variants": [
+        {
+          "id": "9",
+          "label": "9",
+          "price": 170000
+        },
+        {
+          "id": "11",
+          "label": "11",
+          "price": null
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": null
+        },
+        {
+          "id": "19",
+          "label": "19",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "35",
+          "label": "35",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        },
+        {
+          "id": "75",
+          "label": "75",
+          "price": null
+        },
+        {
+          "id": "101",
+          "label": "101",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "roza-kantri-blyuz",
+      "title": "Роза Кантри Блюз",
+      "categories": [
+        "Mono",
+        "rozy"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/roza-kantri-blyuz",
+      "photoLabel": "На фото 15 шт",
+      "media": "country-hands",
+      "gallery": {
+        "hands": "country-hands"
+      },
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 237000,
+          "oldPrice": 270000,
+          "composition": [
+            {
+              "title": "Роза Кантри Блюз",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": null
+        },
+        {
+          "id": "19",
+          "label": "19",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        },
+        {
+          "id": "101",
+          "label": "101",
+          "price": null
+        }
+      ]
+    }
+  ],
+  "flowers": [
+    {
+      "id": "country",
+      "title": "Роза Кантри Блюз",
+      "categories": [
+        "Розы"
+      ],
+      "price": 22000,
+      "minimum": 3,
+      "presets": [
+        3,
+        9,
+        15,
+        25
+      ],
+      "media": "country-vase",
+      "available": true,
+      "oldPrice": 25000
+    },
+    {
+      "id": "dianthus-white",
+      "title": "Диантус белый",
+      "categories": [
+        "Диантусы"
+      ],
+      "price": 13200,
+      "minimum": 5,
+      "presets": [
+        5,
+        25,
+        51,
+        75,
+        101
+      ],
+      "media": "dianthus-white",
+      "available": true,
+      "oldPrice": 15000
+    },
+    {
+      "id": "hydrangea-pink",
+      "title": "Розовая гортензия",
+      "categories": [
+        "Гортензии"
+      ],
+      "price": 39000,
+      "minimum": 3,
+      "presets": [
+        3,
+        9,
+        15,
+        25
+      ],
+      "media": "hydrangea-pink",
+      "available": true
+    },
+    {
+      "id": "winter-red",
+      "title": "Ветка красная заснеженная",
+      "categories": [
+        "Зима"
+      ],
+      "price": 29000,
+      "minimum": 1,
+      "presets": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "media": "winter-red",
+      "available": true
+    },
+    {
+      "id": "mondial",
+      "title": "Роза Мондиаль Белая",
+      "categories": [
+        "Розы"
+      ],
+      "price": 17000,
+      "minimum": 5,
+      "presets": [
+        5,
+        25,
+        51,
+        75,
+        101
+      ],
+      "media": "mondial-vase",
+      "available": true
+    },
+    {
+      "id": "dianthus-green",
+      "title": "Диантус зеленый",
+      "categories": [
+        "Диантусы"
+      ],
+      "price": 13500,
+      "minimum": 5,
+      "presets": [
+        5,
+        25,
+        51,
+        75,
+        101
+      ],
+      "media": "dianthus-green",
+      "available": true,
+      "oldPrice": 15000
+    },
+    {
+      "id": "eryngium",
+      "title": "Эрингиум синий",
+      "categories": [
+        "Экзотика"
+      ],
+      "price": 25000,
+      "minimum": 3,
+      "presets": [
+        3,
+        9,
+        15,
+        25
+      ],
+      "media": "eryngium-blue",
+      "available": true
+    }
+  ],
   "formatFees": {
     "assembled": null,
     "loose": null
@@ -54,5 +438,134 @@
       "baselineAccepted": false,
       "winterApproved": false
     }
-  }
+  },
+  "referenceReview": true,
+  "referenceMedia": [
+    {
+      "id": "mondial-hands",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8341.jpg%3Fv%3D1794258745801&w=3840",
+      "alt": "Белые розы Мондиаль в руках",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "mondial-loose",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7279.jpg%3Fv%3D1792208732421&w=3840",
+      "alt": "Белые розы Мондиаль охапкой",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "mondial-vase",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7282.jpg%3Fv%3D1792208730267&w=3840",
+      "alt": "Белые розы Мондиаль в вазе",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "mondial-box",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7302.jpg%3Fv%3D1792208728527&w=3840",
+      "alt": "Белые розы Мондиаль в коробке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "kahala-hands",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8451.jpg%3Fv%3D1781608173547&w=3840",
+      "alt": "Розы Кахала в упаковке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "ecuador-hands",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1297.jpg%3Fv%3D1796299681401&w=3840",
+      "alt": "Розы Эквадор микс",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "country-hands",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0010.jpg%3Fv%3D1795081133501&w=3840",
+      "alt": "Розы Кантри Блюз в руках",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "country-vase",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8688.jpg%3Fv%3D1781607858415&w=3840",
+      "alt": "Розы Кантри Блюз в вазе",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "dianthus-white",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_9286.jpg%3Fv%3D1782314254238&w=3840",
+      "alt": "Белые диантусы",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "hydrangea-pink",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8467.jpg%3Fv%3D1781608136400&w=3840",
+      "alt": "Розовая гортензия",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "winter-red",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0649.jpg%3Fv%3D1795661069742&w=3840",
+      "alt": "Красная заснеженная ветка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "dianthus-green",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_4461.jpg%3Fv%3D1789137822847&w=3840",
+      "alt": "Зелёные диантусы",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "eryngium-blue",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_6544.jpg%3Fv%3D1791454157541&w=3840",
+      "alt": "Синий эрингиум",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    }
+  ],
+  "deliveryZones": [
+    {
+      "label": "Внутри МКАД",
+      "price": 50000
+    },
+    {
+      "label": "За МКАД до 5 км",
+      "price": 70000
+    },
+    {
+      "label": "За МКАД до 10 км",
+      "price": 90000
+    },
+    {
+      "label": "За МКАД до 15 км",
+      "price": 120000
+    },
+    {
+      "label": "За МКАД до 20 км",
+      "price": 150000
+    }
+  ]
 }
