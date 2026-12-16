@@ -66,6 +66,12 @@
           "label": "51",
           "price": null
         }
+      ],
+      "galleryOrder": [
+        "hands",
+        "loose",
+        "vase",
+        "box"
       ]
     },
     {
@@ -81,7 +87,11 @@
       "photoLabel": "На фото 25 шт",
       "media": "kahala-hands",
       "gallery": {
-        "hands": "kahala-hands"
+        "hands": "kahala-hands",
+        "loose": "roza-kahala-loose",
+        "vase": "roza-kahala-vase",
+        "single": "roza-kahala-single",
+        "box": "roza-kahala-box"
       },
       "variants": [
         {
@@ -136,6 +146,13 @@
           "label": "101",
           "price": null
         }
+      ],
+      "galleryOrder": [
+        "hands",
+        "loose",
+        "vase",
+        "single",
+        "box"
       ]
     },
     {
@@ -151,7 +168,10 @@
       "photoLabel": "На фото 25 шт",
       "media": "ecuador-hands",
       "gallery": {
-        "hands": "ecuador-hands"
+        "hands": "ecuador-hands",
+        "loose": "roza-ekvador-miks-loose",
+        "vase": "roza-ekvador-miks-vase",
+        "box": "roza-ekvador-miks-box"
       },
       "variants": [
         {
@@ -199,6 +219,12 @@
           "label": "101",
           "price": null
         }
+      ],
+      "galleryOrder": [
+        "hands",
+        "loose",
+        "vase",
+        "box"
       ]
     },
     {
@@ -214,7 +240,10 @@
       "photoLabel": "На фото 15 шт",
       "media": "country-hands",
       "gallery": {
-        "hands": "country-hands"
+        "hands": "country-hands",
+        "wrapped": "roza-kantri-blyuz-wrapped",
+        "loose": "roza-kantri-blyuz-loose",
+        "box": "roza-kantri-blyuz-box"
       },
       "variants": [
         {
@@ -255,6 +284,12 @@
           "label": "101",
           "price": null
         }
+      ],
+      "galleryOrder": [
+        "hands",
+        "wrapped",
+        "loose",
+        "box"
       ]
     },
     {
@@ -835,6 +870,86 @@
       "id": "buket-1022-main",
       "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7635.jpg%3Fv%3D1792538224922&w=3840",
       "alt": "Букет 1022",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kahala-loose",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8177.jpg%3Fv%3D1781608506538&w=3840",
+      "alt": "Роза Кахала — Охапка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kahala-vase",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8173.jpg%3Fv%3D1781608521168&w=3840",
+      "alt": "Роза Кахала — В вазе",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kahala-single",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8175.jpg%3Fv%3D1781608513399&w=3840",
+      "alt": "Роза Кахала — Один цветок",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kahala-box",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_8933.jpg%3Fv%3D1782313943932&w=3840",
+      "alt": "Роза Кахала — В коробке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-ekvador-miks-loose",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1301.jpg%3Fv%3D1796299681401&w=3840",
+      "alt": "Роза Эквадор микс — Охапка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-ekvador-miks-vase",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1302.jpg%3Fv%3D1796299681401&w=3840",
+      "alt": "Роза Эквадор микс — В вазе",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-ekvador-miks-box",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1299.jpg%3Fv%3D1796299681401&w=3840",
+      "alt": "Роза Эквадор микс — В коробке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kantri-blyuz-wrapped",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0003.jpg%3Fv%3D1795081133501&w=3840",
+      "alt": "Роза Кантри Блюз — В упаковке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kantri-blyuz-loose",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0004.jpg%3Fv%3D1795081133501&w=3840",
+      "alt": "Роза Кантри Блюз — Охапка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kantri-blyuz-box",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0011.jpg%3Fv%3D1795081133501&w=3840",
+      "alt": "Роза Кантри Блюз — В коробке",
       "approved": true,
       "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
       "referenceRemote": true
