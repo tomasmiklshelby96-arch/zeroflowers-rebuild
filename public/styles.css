@@ -84,3 +84,9 @@ html{font-family:Inter,Arial,system-ui,sans-serif;color:var(--ink);background:#f
   @supports(grid-template-rows:subgrid){.grid>.product-tile{row-gap:6px}.grid>.product-tile>.product-options{min-block-size:0}}
 }
 @media(prefers-reduced-motion:reduce){.delivery-zone,.tile>button.product-add,.tile>button.flower-add,.summary>button{transition:none}}
+
+/* Larger bouquet cards: three per row on desktop, two on tablet/mobile, one on very narrow screens. Scope to product grids only. */
+.grid:has(>.product-tile){grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px}
+@media(max-width:850px){.grid:has(>.product-tile){grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}}
+@media(max-width:700px){.grid:has(>.product-tile){column-gap:9px}}
+@media(max-width:360px){.grid:has(>.product-tile){grid-template-columns:minmax(0,1fr)}}
