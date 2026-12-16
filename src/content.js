@@ -1,7 +1,7 @@
 // Approved local media only; no external image hotlinks or implicit permission.
 export const mediaPath = /^\/media\/[a-zA-Z0-9_-]+\.(?:png|jpe?g|webp|avif)$/i;
-export const gallerySlots = ['hands','loose','vase','box'];
-export const galleryLabels = {hands:'В руках',loose:'Охапка',vase:'В вазе',box:'В коробке'};
+export const gallerySlots = ['hands','loose','vase','box','single','wrapped'];
+export const galleryLabels = {hands:'В руках',loose:'Охапка',vase:'В вазе',box:'В коробке',single:'Один цветок',wrapped:'В упаковке'};
 export function mediaFor(data,id) {
   const m=data.media?.find(x=>x.id===id);
   if(m&&m.approved===true&&typeof m.permission==='string'&&m.permission.trim()&&mediaPath.test(m.path))return m;
@@ -12,7 +12,8 @@ export function mediaFor(data,id) {
   return null;
 }
 export function galleryFor(data,product) {
-  return gallerySlots.map(slot=>({slot,label:galleryLabels[slot],media:mediaFor(data,product.gallery?.[slot])}));
+  const order=Array.isArray(product.galleryOrder)?product.galleryOrder:['hands','loose','vase','box'];
+  return order.filter(slot=>gallerySlots.includes(slot)).map(slot=>({slot,label:galleryLabels[slot],media:mediaFor(data,product.gallery?.[slot])}));
 }
 export function compositionFor(variant){return Array.isArray(variant?.composition)?variant.composition:[]}
 export function validateContent(data){
@@ -37,6 +38,7 @@ export function validateContent(data){
   for(const f of data.flowers||[])check(f.media,'flower '+f.id);
   for(const p of data.products||[]){
     check(p.media,'product '+p.id);
+    if(p.galleryOrder&&(!Array.isArray(p.galleryOrder)||new Set(p.galleryOrder).size!==p.galleryOrder.length||p.galleryOrder.some(s=>!gallerySlots.includes(s))))issue(p.id,'invalid gallery order');
     for(const [slot,id] of Object.entries(p.gallery||{})){if(!gallerySlots.includes(slot))issue(p.id,'unknown gallery slot '+slot);check(id,p.id+'.'+slot)}
     for(const v of p.variants||[])for(const item of compositionFor(v))if(typeof item.title!=='string'||!item.title.trim()||typeof item.amount!=='number'||!Number.isFinite(item.amount)||item.amount<=0||typeof item.unit!=='string'||!item.unit.trim())issue(p.id+'.'+v.id,'invalid composition item');
   }
