@@ -41,5 +41,18 @@
     "Экзотика"
   ],
   "media": [],
-  "home": {}
+  "home": {
+    "referenceHero": {
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "heading": [
+        "ZERO",
+        "ПЕРЕПЛАТ"
+      ],
+      "subtitle": "цветы — как стиль жизни",
+      "referenceImageUrl": "https://zeroflowers.ru/hero-winter-2475.jpg",
+      "baselineAccepted": false,
+      "winterApproved": false
+    }
+  }
 }
