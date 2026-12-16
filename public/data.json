@@ -427,6 +427,7 @@
       "id": "buket-1511",
       "title": "Букет 1511",
       "categories": [
+        "zima",
         "bukety"
       ],
       "available": true,
@@ -467,6 +468,7 @@
       "id": "buket-1694",
       "title": "Букет 1694",
       "categories": [
+        "zima",
         "bukety"
       ],
       "available": true,
@@ -542,6 +544,243 @@
         {
           "id": "XL",
           "label": "XL",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "buket-3815",
+      "title": "Букет 3815",
+      "categories": [
+        "zima",
+        "bukety"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/buket-3815",
+      "photoLabel": "На фото размер XS",
+      "media": "buket-3815-main",
+      "gallery": {
+        "hands": "buket-3815-main"
+      },
+      "displayPrice": 210000,
+      "referenceNote": "Цена в каталоге; привязка цены к размеру требует проверки.",
+      "variants": [
+        {
+          "id": "XS",
+          "label": "XS",
+          "price": null
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "price": null
+        },
+        {
+          "id": "M",
+          "label": "M",
+          "price": null
+        },
+        {
+          "id": "L",
+          "label": "L",
+          "price": null
+        },
+        {
+          "id": "XL",
+          "label": "XL",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "buket-7548",
+      "title": "Букет 7548",
+      "categories": [
+        "zima",
+        "bukety"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/buket-7548",
+      "photoLabel": "На фото размер S",
+      "media": "buket-7548-main",
+      "gallery": {
+        "hands": "buket-7548-main"
+      },
+      "displayPrice": 300000,
+      "referenceNote": "Цена в каталоге; привязка цены к размеру требует проверки.",
+      "variants": [
+        {
+          "id": "XS",
+          "label": "XS",
+          "price": null
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "price": null
+        },
+        {
+          "id": "M",
+          "label": "M",
+          "price": null
+        },
+        {
+          "id": "L",
+          "label": "L",
+          "price": null
+        },
+        {
+          "id": "XL",
+          "label": "XL",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "mozhzhevelnik-ohapka",
+      "title": "Можжевельник охапка",
+      "categories": [
+        "zima"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/mozhzhevelnik-ohapka",
+      "photoLabel": "На фото 1 шт",
+      "media": "mozhzhevelnik-ohapka-main",
+      "gallery": {
+        "hands": "mozhzhevelnik-ohapka-main"
+      },
+      "variants": [
+        {
+          "id": "1",
+          "label": "1",
+          "price": 250000,
+          "composition": [
+            {
+              "title": "Можжевельник охапка",
+              "amount": 1,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "price": null
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "price": null
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "price": null
+        },
+        {
+          "id": "5",
+          "label": "5",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "pinus-ohapka",
+      "title": "Пинус охапка",
+      "categories": [
+        "zima"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/pinus-ohapka",
+      "photoLabel": "На фото 1 шт",
+      "media": "pinus-ohapka-main",
+      "gallery": {
+        "hands": "pinus-ohapka-main"
+      },
+      "variants": [
+        {
+          "id": "1",
+          "label": "1",
+          "price": 190000,
+          "composition": [
+            {
+              "title": "Пинус охапка",
+              "amount": 1,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "price": null
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "price": null
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "price": null
+        },
+        {
+          "id": "5",
+          "label": "5",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "tuya-ohapka",
+      "title": "Туя охапка",
+      "categories": [
+        "zima"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/tuya-ohapka",
+      "photoLabel": "На фото 1 шт",
+      "media": "tuya-ohapka-main",
+      "gallery": {
+        "hands": "tuya-ohapka-main"
+      },
+      "variants": [
+        {
+          "id": "1",
+          "label": "1",
+          "price": 210000,
+          "composition": [
+            {
+              "title": "Туя охапка",
+              "amount": 1,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "label": "2",
+          "price": null
+        },
+        {
+          "id": "3",
+          "label": "3",
+          "price": null
+        },
+        {
+          "id": "4",
+          "label": "4",
+          "price": null
+        },
+        {
+          "id": "5",
+          "label": "5",
           "price": null
         }
       ]
@@ -950,6 +1189,46 @@
       "id": "roza-kantri-blyuz-box",
       "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0011.jpg%3Fv%3D1795081133501&w=3840",
       "alt": "Роза Кантри Блюз — В коробке",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "buket-3815-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1830.jpg%3Fv%3D1797031923939&w=3840",
+      "alt": "Букет 3815",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "buket-7548-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1856.jpg%3Fv%3D1796772701730&w=3840",
+      "alt": "Букет 7548",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "mozhzhevelnik-ohapka-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0606.jpg%3Fv%3D1795655147603&w=3840",
+      "alt": "Можжевельник охапка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "pinus-ohapka-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0607.jpg%3Fv%3D1795655528363&w=3840",
+      "alt": "Пинус охапка",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "tuya-ohapka-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_0600.jpg%3Fv%3D1795655112642&w=3840",
+      "alt": "Туя охапка",
       "approved": true,
       "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
       "referenceRemote": true
