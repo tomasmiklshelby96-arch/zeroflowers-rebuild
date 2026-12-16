@@ -26,14 +26,16 @@ function productCard(p,parent,detail=false){const a=el('article',undefined,paren
 function grid(parent=main){return el('section',undefined,parent,'grid')}
 function categoryNav(parent,current){const nav=el('nav',undefined,parent,'chips');nav.setAttribute('aria-label','Категории товаров');link(nav,'Все','/shop','chip-link');for(const c of data.categories)link(nav,c.label,'/shop?category='+encodeURIComponent(c.id),'chip-link');return nav}
 function renderReferenceHero(){
-  const requested=new URL(location.href).searchParams.get('season')==='winter';
+  const season=new URL(location.href).searchParams.get('season');
+  const requested=season==='winter';
+  const preview=season==='preview'&&data.referenceReview===true;
   const ref=referenceHeroFor(data,requested);
   const hero=el('section',undefined,main,'hero reference-hero');
   if(!ref){
     el('p','Первый экран ожидает утверждённых материалов и визуального эталона.',hero,'reference-blocked');
     return;
   }
-  hero.classList.toggle('season-winter',ref.winter);
+  hero.classList.toggle('season-winter',ref.winter||preview);
   const art=el('div',undefined,hero,'hero-art');
   photo(art,ref.media,'Фото первого экрана',true);
   const copy=el('div',undefined,hero,'hero-copy');
@@ -43,9 +45,14 @@ function renderReferenceHero(){
   const nav=el('nav',undefined,copy,'toolbar');
   link(nav,'Собрать букет','/constructor','chip-link cta');
   link(nav,'Перейти в каталог','/shop','chip-link');
-  if(ref.winter){
+  if(data.referenceReview){const a=el('a',preview?'Обычная версия':'Новогоднее оформление',copy,'season-preview-link');const u=new URL(location.href);if(preview)u.searchParams.delete('season');else u.searchParams.set('season','preview');a.href=u.href;}
+  if(ref.winter||preview){
+    if(preview)el('p','Новогодний вариант — эскиз оформления, до приёмки.',copy,'muted');
     const decoration=el('div',undefined,art,'winter-decoration');
     decoration.setAttribute('aria-hidden','true');
+    const lights=el('div',undefined,decoration,'winter-lights');
+    for(let i=0;i<12;i++){const bulb=el('i',undefined,lights,'winter-bulb');bulb.style.setProperty('--i',String(i));}
+    for(const side of ['left','right']){const sprig=el('div',undefined,decoration,'winter-sprig '+side);for(let i=0;i<9;i++){const needle=el('i',undefined,sprig);needle.style.setProperty('--i',String(i));}}
     for(let i=0;i<12;i++){
       const dot=el('i',undefined,decoration,'snow-dot');
       dot.style.setProperty('--x',((i*37)%97)+'%');
