@@ -71,10 +71,11 @@ html{font-family:Inter,Arial,system-ui,sans-serif;color:var(--ink);background:#f
 .constructor-filters+.split{margin-top:0}
 .delivery-zone{position:relative;min-width:0;transition:background .22s ease,border-color .22s ease,box-shadow .22s ease}
 .delivery-zones-winter>.delivery-zone{isolation:isolate}
+/* A soft light behind the card, not on its surface. */
 @media(hover:hover){
-  .delivery-zones-winter>.delivery-zone:hover{background:radial-gradient(ellipse at 50% 0%,#fff0bd 0%,#fff9e8 43%,#fffefa 100%);border-color:#e2b95d;box-shadow:0 0 0 1px #f4d28a,0 0 22px 4px #f0c05e70,inset 0 0 24px #ffdf894d}
+  .delivery-zones-winter>.delivery-zone:hover{background:#fff;border-color:var(--line);box-shadow:0 3px 22px 4px rgba(255,218,122,.24),0 0 34px 1px rgba(255,231,165,.13)}
 }
-.delivery-zones-winter>.delivery-zone:active,.delivery-zones-winter>.delivery-zone:focus-within{background:radial-gradient(ellipse at 50% 0%,#fff0bd 0%,#fff9e8 43%,#fffefa 100%);border-color:#e2b95d;box-shadow:0 0 0 1px #f4d28a,0 0 18px 3px #f0c05e60}
+.delivery-zones-winter>.delivery-zone:active,.delivery-zones-winter>.delivery-zone:focus-within{background:#fff;border-color:var(--line);box-shadow:0 3px 22px 4px rgba(255,218,122,.24),0 0 34px 1px rgba(255,231,165,.13)}
 @media(max-width:700px){
   .product-tile .product-options{min-block-size:94px}
   .tile .product-options button,.tile .flower-options button{min-width:28px;min-height:30px}
