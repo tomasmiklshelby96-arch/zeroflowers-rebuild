@@ -1,0 +1,489 @@
+{
+  "qa": true,
+  "demoVisual": true,
+  "categories": [
+    {
+      "id": "zima",
+      "label": "Сезонные",
+      "media": "winter"
+    },
+    {
+      "id": "mono",
+      "label": "Монобукеты",
+      "media": "cream"
+    },
+    {
+      "id": "bukety",
+      "label": "Сборные букеты",
+      "media": "pink"
+    },
+    {
+      "id": "rozy",
+      "label": "Розы",
+      "media": "ruby"
+    },
+    {
+      "id": "hrizantema",
+      "label": "Хризантемы"
+    },
+    {
+      "id": "ekzotika",
+      "label": "Экзотика"
+    }
+  ],
+  "constructorCategories": [
+    "Розы",
+    "Гортензии",
+    "Сезонные",
+    "Диантусы",
+    "Хризантемы",
+    "Зелень и ветки",
+    "Экзотика"
+  ],
+  "formatFees": {
+    "assembled": 30000,
+    "loose": 0
+  },
+  "products": [
+    {
+      "id": "cream",
+      "title": "Белые розы",
+      "categories": [
+        "rozy",
+        "mono"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 219000,
+          "composition": [
+            {
+              "title": "Роза кремовая",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "label": "17",
+          "price": 319000,
+          "composition": [
+            {
+              "title": "Роза кремовая",
+              "amount": 17,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": 449000,
+          "composition": [
+            {
+              "title": "Роза кремовая",
+              "amount": 25,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "35",
+          "label": "35",
+          "price": 609000,
+          "composition": [
+            {
+              "title": "Роза кремовая",
+              "amount": 35,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": 849000,
+          "composition": [
+            {
+              "title": "Роза кремовая",
+              "amount": 51,
+              "unit": "шт."
+            }
+          ]
+        }
+      ],
+      "media": "cream",
+      "photoLabel": "Иллюстрация композиции"
+    },
+    {
+      "id": "peach",
+      "title": "Персиковые садовые розы",
+      "categories": [
+        "rozy",
+        "mono"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 299000,
+          "composition": [
+            {
+              "title": "Роза персиковая",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": 389000,
+          "composition": [
+            {
+              "title": "Роза персиковая",
+              "amount": 15,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": 599000,
+          "composition": [
+            {
+              "title": "Роза персиковая",
+              "amount": 25,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "35",
+          "label": "35",
+          "price": 819000,
+          "composition": [
+            {
+              "title": "Роза персиковая",
+              "amount": 35,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": 1149000,
+          "composition": [
+            {
+              "title": "Роза персиковая",
+              "amount": 51,
+              "unit": "шт."
+            }
+          ]
+        }
+      ],
+      "media": "peach",
+      "photoLabel": "Иллюстрация композиции"
+    },
+    {
+      "id": "pink",
+      "title": "Розовое облако",
+      "categories": [
+        "bukety",
+        "rozy"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "s",
+          "label": "S",
+          "price": 349000
+        },
+        {
+          "id": "m",
+          "label": "M",
+          "price": 499000
+        },
+        {
+          "id": "l",
+          "label": "L",
+          "price": 689000
+        }
+      ],
+      "media": "pink",
+      "photoLabel": "Иллюстрация композиции"
+    },
+    {
+      "id": "ruby",
+      "title": "Малиновый бархат",
+      "categories": [
+        "rozy",
+        "mono"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 249000,
+          "composition": [
+            {
+              "title": "Роза бордовая",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": 329000,
+          "composition": [
+            {
+              "title": "Роза бордовая",
+              "amount": 15,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": 519000,
+          "composition": [
+            {
+              "title": "Роза бордовая",
+              "amount": 25,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": 999000,
+          "composition": [
+            {
+              "title": "Роза бордовая",
+              "amount": 51,
+              "unit": "шт."
+            }
+          ]
+        }
+      ],
+      "media": "ruby",
+      "photoLabel": "Иллюстрация композиции"
+    },
+    {
+      "id": "hydrangea",
+      "title": "Белая гортензия",
+      "categories": [
+        "mono"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "3",
+          "label": "3",
+          "price": 229000,
+          "composition": [
+            {
+              "title": "Гортензия белая",
+              "amount": 3,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "label": "5",
+          "price": 349000,
+          "composition": [
+            {
+              "title": "Гортензия белая",
+              "amount": 5,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "label": "7",
+          "price": 469000,
+          "composition": [
+            {
+              "title": "Гортензия белая",
+              "amount": 7,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "price": 589000,
+          "composition": [
+            {
+              "title": "Гортензия белая",
+              "amount": 9,
+              "unit": "шт."
+            }
+          ]
+        }
+      ],
+      "media": "hydrangea",
+      "photoLabel": "Иллюстрация композиции"
+    },
+    {
+      "id": "winter",
+      "title": "Зимняя история",
+      "categories": [
+        "zima",
+        "bukety"
+      ],
+      "available": true,
+      "variants": [
+        {
+          "id": "s",
+          "label": "S",
+          "price": 389000
+        },
+        {
+          "id": "m",
+          "label": "M",
+          "price": 549000
+        },
+        {
+          "id": "l",
+          "label": "L",
+          "price": 749000
+        }
+      ],
+      "media": "winter",
+      "photoLabel": "Иллюстрация композиции"
+    }
+  ],
+  "flowers": [
+    {
+      "id": "f-cream",
+      "title": "Кремовая роза",
+      "categories": [
+        "Розы"
+      ],
+      "price": 19000,
+      "minimum": 5,
+      "presets": [
+        5,
+        11,
+        15,
+        25
+      ],
+      "available": true,
+      "media": "cream"
+    },
+    {
+      "id": "f-peach",
+      "title": "Персиковая роза",
+      "categories": [
+        "Розы"
+      ],
+      "price": 27000,
+      "minimum": 5,
+      "presets": [
+        5,
+        11,
+        15,
+        25
+      ],
+      "available": true,
+      "media": "peach"
+    },
+    {
+      "id": "f-ruby",
+      "title": "Бордовая роза",
+      "categories": [
+        "Розы"
+      ],
+      "price": 22000,
+      "minimum": 5,
+      "presets": [
+        5,
+        11,
+        15,
+        25
+      ],
+      "available": true,
+      "media": "ruby"
+    },
+    {
+      "id": "f-hydrangea",
+      "title": "Белая гортензия",
+      "categories": [
+        "Гортензии"
+      ],
+      "price": 54000,
+      "minimum": 3,
+      "presets": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "available": true,
+      "media": "hydrangea"
+    }
+  ],
+  "media": [
+    {
+      "id": "cream",
+      "path": "/media/cream.webp",
+      "alt": "Белые розы",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    },
+    {
+      "id": "peach",
+      "path": "/media/peach.webp",
+      "alt": "Персиковые садовые розы",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    },
+    {
+      "id": "pink",
+      "path": "/media/pink.webp",
+      "alt": "Розовое облако",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    },
+    {
+      "id": "ruby",
+      "path": "/media/ruby.webp",
+      "alt": "Малиновый бархат",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    },
+    {
+      "id": "hydrangea",
+      "path": "/media/hydrangea.webp",
+      "alt": "Белая гортензия",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    },
+    {
+      "id": "winter",
+      "path": "/media/winter.webp",
+      "alt": "Зимняя история",
+      "approved": true,
+      "permission": "AI-generated illustration for this independent demo, 2026-12-16; not an original store photograph"
+    }
+  ],
+  "home": {
+    "heroMedia": "pink"
+  }
+}

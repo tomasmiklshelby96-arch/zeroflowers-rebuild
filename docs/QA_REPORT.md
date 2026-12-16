@@ -30,3 +30,6 @@ Node.js >=20, Python 3 и Chromium (либо Playwright Chromium).
 
 ## 15.12.2026 — статическая демонстрация
 `node scripts/build-preview.js` и `node --check` встроенного JS: успешно. `npm test`: 14/14; `npm run validate:content`: успешно (рабочий каталог пуст). Браузерные проверки и сравнение с оригиналом не выполнены. QA-демо не оформляет реальные заказы.
+
+## v0.4.0
+14/14 existing Node unit tests passed locally. Visual demo schema valid, six products and six images. Inline JS syntax valid. Browser screenshot attempt timed out; no E2E browser result or exact original visual comparison. Static page committed and retrieved with six embedded images. Live deployment not independently verified. Source reconstruction matches published HTML (excluding trailing newline, if any).
