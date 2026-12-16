@@ -4,7 +4,12 @@ export const gallerySlots = ['hands','loose','vase','box'];
 export const galleryLabels = {hands:'В руках',loose:'Охапка',vase:'В вазе',box:'В коробке'};
 export function mediaFor(data,id) {
   const m=data.media?.find(x=>x.id===id);
-  return m&&m.approved===true&&typeof m.permission==='string'&&m.permission.trim()&&mediaPath.test(m.path)?m:null;
+  if(m&&m.approved===true&&typeof m.permission==='string'&&m.permission.trim()&&mediaPath.test(m.path))return m;
+  if(data.referenceReview!==true)return null;
+  const r=data.referenceMedia?.find(x=>x.id===id);
+  if(!r||r.approved!==true||r.referenceRemote!==true||typeof r.permission!=='string'||!r.permission.trim())return null;
+  try{const u=new URL(r.path);const source=u.searchParams.get('url');if(u.origin==='https://zeroflowers.ru'&&u.pathname==='/_next/image'&&source&&/^\/api\/media\/file\/[a-zA-Z0-9_-]+\.jpg\?v=\d+$/.test(source)&&u.searchParams.get('q')==='80'&&u.searchParams.get('w')==='3840')return r;}catch{}
+  return null;
 }
 export function galleryFor(data,product) {
   return gallerySlots.map(slot=>({slot,label:galleryLabels[slot],media:mediaFor(data,product.gallery?.[slot])}));
@@ -18,6 +23,12 @@ export function validateContent(data){
     if(!m.id||ids.has(m.id))issue(p,'missing/duplicate id');ids.add(m.id);
     if(!mediaPath.test(m.path||'')||paths.has(m.path))issue(p,'invalid/duplicate local path');paths.add(m.path);
     if(m.approved!==true||typeof m.permission!=='string'||!m.permission.trim())issue(p,'explicit permission record required');
+    if(typeof m.alt!=='string'||!m.alt.trim())issue(p,'alt text required');
+  }
+  for(const [i,m] of (data.referenceMedia||[]).entries()){
+    const p='referenceMedia['+i+']';
+    if(!m.id||ids.has(m.id))issue(p,'missing/duplicate id');ids.add(m.id);
+    if(!mediaFor(data,m.id))issue(p,'invalid review reference');
     if(typeof m.alt!=='string'||!m.alt.trim())issue(p,'alt text required');
   }
   const check=(id,p)=>{if(id!=null&&!mediaFor(data,id))issue(p,'unapproved or unknown media');};
