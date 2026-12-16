@@ -36,7 +36,10 @@ export function validateContent(data){
 export function referenceHeroFor(data,seasonRequested=false){
   const cfg=data.home?.referenceHero;
   if(!cfg||cfg.approved!==true||typeof cfg.permission!=='string'||!cfg.permission.trim())return null;
-  const media=mediaFor(data,cfg.media);
+  const local=mediaFor(data,cfg.media);
+  // Only the verified reference URL is allowed as a temporary review fallback.
+  const source=cfg.referenceImageUrl==='https://zeroflowers.ru/hero-winter-2475.jpg'?{path:cfg.referenceImageUrl,alt:'Девушка с зимним букетом',referenceRemote:true}:null;
+  const media=local||source;
   if(!media||!Array.isArray(cfg.heading)||cfg.heading.length!==2||!cfg.heading.every(s=>typeof s==='string'&&s.trim())||typeof cfg.subtitle!=='string'||!cfg.subtitle.trim())return null;
   const winter=seasonRequested&&cfg.baselineAccepted===true&&cfg.winterApproved===true?mediaFor(data,cfg.winterMedia):null;
   return {heading:cfg.heading,subtitle:cfg.subtitle,media:winter||media,winter:Boolean(winter)};
