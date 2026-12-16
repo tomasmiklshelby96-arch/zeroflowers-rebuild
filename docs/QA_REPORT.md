@@ -33,3 +33,6 @@ Node.js >=20, Python 3 и Chromium (либо Playwright Chromium).
 
 ## v0.4.0
 14/14 existing Node unit tests passed locally. Visual demo schema valid, six products and six images. Inline JS syntax valid. Browser screenshot attempt timed out; no E2E browser result or exact original visual comparison. Static page committed and retrieved with six embedded images. Live deployment not independently verified. Source reconstruction matches published HTML (excluding trailing newline, if any).
+
+## v0.5.0-review
+Добавлены 4 модульных сценария reference-hero.test.js (gate разрешения, проверка изображения и текста, обычный режим, условия сезона). Существующие 14 тестов относятся к предыдущей версии до повторного запуска. E2E, скриншоты и соответствие оригиналу не подтверждены. Проверка: npm test; npm run validate:content; npm run build:preview; запуск локально npm start. Для отдельной синтетической проверки npm run build:preview -- --demo. Не публиковать сборку без согласования. DNS оригинала недоступен, публичная Pages сборка не прочитана веб-инструментом.
