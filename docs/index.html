@@ -125,7 +125,8 @@ function referenceHeroFor(data,seasonRequested=false){
 }
 
 const data={"products":[],"flowers":[],"formatFees":{"assembled":null,"loose":null},"categories":[{"id":"zima","label":"Зима"},{"id":"Mono","label":"Монобукеты"},{"id":"bukety","label":"Сборные букеты"},{"id":"rozy","label":"Розы"},{"id":"hrizantema","label":"Хризантема"},{"id":"ekzotika","label":"Экзотика"}],"constructorCategories":["Зима","Розы","Диантусы","Хризантемы","Гортензии","Зелень и ветки","Экзотика"],"media":[],"home":{"referenceHero":{"approved":true,"permission":"16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.","heading":["ZERO","ПЕРЕПЛАТ"],"subtitle":"цветы — как стиль жизни","referenceImageUrl":"https://zeroflowers.ru/hero-winter-2475.jpg","baselineAccepted":false,"winterApproved":false}}};
-const previewPhotos = {};
+const previewPhotos = {
+};
 const main=document.querySelector('#app'),status=document.querySelector('#status');
 const prefix='rebuild:preview:v4:'+(data.qa?'qa:':'production:');
 function load(key,fallback){try{const v=JSON.parse(localStorage.getItem(prefix+key));return Array.isArray(fallback)&&!Array.isArray(v)?fallback:v??fallback}catch{return fallback}}
