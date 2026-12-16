@@ -31,3 +31,13 @@ export function validateContent(data){
   }
   return errors;
 }
+
+/** Reference assets require an explicit approval record; demo assets are never an automatic fallback. */
+export function referenceHeroFor(data,seasonRequested=false){
+  const cfg=data.home?.referenceHero;
+  if(!cfg||cfg.approved!==true||typeof cfg.permission!=='string'||!cfg.permission.trim())return null;
+  const media=mediaFor(data,cfg.media);
+  if(!media||!Array.isArray(cfg.heading)||cfg.heading.length!==2||!cfg.heading.every(s=>typeof s==='string'&&s.trim())||typeof cfg.subtitle!=='string'||!cfg.subtitle.trim())return null;
+  const winter=seasonRequested&&cfg.baselineAccepted===true&&cfg.winterApproved===true?mediaFor(data,cfg.winterMedia):null;
+  return {heading:cfg.heading,subtitle:cfg.subtitle,media:winter||media,winter:Boolean(winter)};
+}
