@@ -1,9 +1,9 @@
 import {readFileSync as read, writeFileSync as write, readdirSync} from 'node:fs';
 const file=p=>read(new URL('../'+p,import.meta.url),'utf8');
-const data=JSON.parse(file('test/fixtures/visual-demo.json'));
+const data=JSON.parse(file(process.argv.includes('--demo')?'test/fixtures/visual-demo.json':'public/data.json'));
 let app=file('public/app.js').replace(/^import .*;\n/gm,'').replace(/const data=await fetch\([^\n]+/,'const data='+JSON.stringify(data)+';');
 app=app.replaceAll('location.pathname+location.search','route().pathname+route().search').replaceAll('location.pathname','route().pathname').replaceAll('location.search','route().search').replace('a.href=href;','a.href="#"+href;').replace("const prefix='rebuild:v4:'","const prefix='rebuild:preview:v4:'");
-const files=readdirSync(new URL('../public/media/',import.meta.url)).filter(p=>p.endsWith('.webp')).sort();
+const files=readdirSync(new URL('../public/media/',import.meta.url)).filter(p=>p.endsWith('.webp') && (data.media||[]).some(m=>m.approved===true && m.permission?.trim() && m.path==='/media/'+p)).sort();
 const photos=['const previewPhotos = {'];
 for(const name of files){ const bytes=read(new URL('../public/media/'+name,import.meta.url)).toString('base64'); photos.push("  '/media/"+name+"': [",...(bytes.match(/.{1,900}/g)||[]).map(x=>"    '"+x+"',"),"  ].join(''),"); }
 photos.push('};');
