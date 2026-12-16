@@ -920,27 +920,33 @@
   "categories": [
     {
       "id": "zima",
-      "label": "Зима"
+      "label": "Зима",
+      "media": "buket-1511-main"
     },
     {
       "id": "Mono",
-      "label": "Монобукеты"
+      "label": "Монобукеты",
+      "media": "mondial-hands"
     },
     {
       "id": "bukety",
-      "label": "Сборные букеты"
+      "label": "Сборные букеты",
+      "media": "buket-1022-main"
     },
     {
       "id": "rozy",
-      "label": "Розы"
+      "label": "Розы",
+      "media": "kahala-hands"
     },
     {
       "id": "hrizantema",
-      "label": "Хризантема"
+      "label": "Хризантема",
+      "media": "santini-sanap-main"
     },
     {
       "id": "ekzotika",
-      "label": "Экзотика"
+      "label": "Экзотика",
+      "media": "eryngium-blue"
     }
   ],
   "constructorCategories": [
