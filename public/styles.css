@@ -25,3 +25,6 @@ html{font-family:Inter,Arial,system-ui,sans-serif;color:var(--ink);background:#f
 @keyframes reference-snow{to{transform:translate(12px,calc(100vh + 8px));opacity:.15}}
 @media(max-width:700px){.snow-dot:nth-child(n+5){display:none}.reference-hero .hero-copy{padding:var(--reference-hero-mobile-padding,16px)}}
 @media(prefers-reduced-motion:reduce){.snow-dot{animation:none;display:none}}
+
+/* Provisional portrait display using the reference image's verified 3:4 dimensions; page geometry still unmeasured. */
+.reference-hero .hero-art{aspect-ratio:3/4;width:min(100%,450px);margin-inline:auto}.reference-hero .hero-art img{object-fit:contain}.reference-hero .hero-copy{text-align:center}.reference-hero .hero-copy .toolbar{justify-content:center}@media(min-width:701px){.reference-hero{grid-template-columns:1fr 1fr;align-items:center}}
