@@ -256,6 +256,260 @@
           "price": null
         }
       ]
+    },
+    {
+      "id": "santini-sanap",
+      "title": "Сантини санап",
+      "categories": [
+        "Mono",
+        "hrizantema"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/santini-sanap",
+      "photoLabel": "На фото 15 шт",
+      "media": "santini-sanap-main",
+      "gallery": {
+        "hands": "santini-sanap-main"
+      },
+      "referenceNote": "Каталог и карточка расходятся по цене",
+      "displayPrice": 147000,
+      "displayOldPrice": 210000,
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": null
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": null
+        },
+        {
+          "id": "19",
+          "label": "19",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "31",
+          "label": "31",
+          "price": null
+        },
+        {
+          "id": "39",
+          "label": "39",
+          "price": null
+        },
+        {
+          "id": "45",
+          "label": "45",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "roza-kandelayt",
+      "title": "Роза Канделайт",
+      "categories": [
+        "Mono",
+        "rozy"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/roza-kandelayt",
+      "photoLabel": "На фото 25 шт",
+      "media": "roza-kandelayt-main",
+      "gallery": {
+        "hands": "roza-kandelayt-main"
+      },
+      "variants": [
+        {
+          "id": "11",
+          "label": "11",
+          "price": 280000,
+          "composition": [
+            {
+              "title": "Роза Канделайт",
+              "amount": 11,
+              "unit": "шт."
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "label": "15",
+          "price": null
+        },
+        {
+          "id": "19",
+          "label": "19",
+          "price": null
+        },
+        {
+          "id": "25",
+          "label": "25",
+          "price": null
+        },
+        {
+          "id": "31",
+          "label": "31",
+          "price": null
+        },
+        {
+          "id": "41",
+          "label": "41",
+          "price": null
+        },
+        {
+          "id": "51",
+          "label": "51",
+          "price": null
+        },
+        {
+          "id": "75",
+          "label": "75",
+          "price": null
+        },
+        {
+          "id": "101",
+          "label": "101",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "buket-1511",
+      "title": "Букет 1511",
+      "categories": [
+        "bukety"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/buket-1511",
+      "photoLabel": "На фото размер S",
+      "media": "buket-1511-main",
+      "gallery": {
+        "hands": "buket-1511-main"
+      },
+      "referenceNote": "Каталог 1960 ₽, карточка 2500 ₽ (разные даты извлечения)",
+      "displayPrice": 196000,
+      "displayOldPrice": 280000,
+      "variants": [
+        {
+          "id": "S",
+          "label": "S",
+          "price": null
+        },
+        {
+          "id": "M",
+          "label": "M",
+          "price": null
+        },
+        {
+          "id": "L",
+          "label": "L",
+          "price": null
+        },
+        {
+          "id": "XL",
+          "label": "XL",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "buket-1694",
+      "title": "Букет 1694",
+      "categories": [
+        "bukety"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/buket-1694",
+      "photoLabel": "На фото размер S",
+      "media": "buket-1694-main",
+      "gallery": {
+        "hands": "buket-1694-main"
+      },
+      "referenceNote": "Не подтверждён выбранный размер для цены и состава",
+      "displayPrice": 280000,
+      "variants": [
+        {
+          "id": "XS",
+          "label": "XS",
+          "price": null
+        },
+        {
+          "id": "S",
+          "label": "S",
+          "price": null
+        },
+        {
+          "id": "M",
+          "label": "M",
+          "price": null
+        },
+        {
+          "id": "L",
+          "label": "L",
+          "price": null
+        },
+        {
+          "id": "XL",
+          "label": "XL",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "buket-1022",
+      "title": "Букет 1022",
+      "categories": [
+        "bukety"
+      ],
+      "available": true,
+      "referenceSnapshot": "2026-12-16",
+      "source": "https://zeroflowers.ru/products/buket-1022",
+      "photoLabel": "На фото размер M",
+      "media": "buket-1022-main",
+      "gallery": {
+        "hands": "buket-1022-main"
+      },
+      "referenceNote": "Не подтверждён выбранный размер для цены и состава",
+      "displayPrice": 340000,
+      "variants": [
+        {
+          "id": "S",
+          "label": "S",
+          "price": null
+        },
+        {
+          "id": "M",
+          "label": "M",
+          "price": null
+        },
+        {
+          "id": "L",
+          "label": "L",
+          "price": null
+        },
+        {
+          "id": "XL",
+          "label": "XL",
+          "price": null
+        }
+      ]
     }
   ],
   "flowers": [
@@ -541,6 +795,46 @@
       "id": "eryngium-blue",
       "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_6544.jpg%3Fv%3D1791454157541&w=3840",
       "alt": "Синий эрингиум",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "santini-sanap-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7573.jpg%3Fv%3D1792534856705&w=3840",
+      "alt": "Сантини санап",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "roza-kandelayt-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1836.jpg%3Fv%3D1797031971346&w=3840",
+      "alt": "Роза Канделайт",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "buket-1511-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_1865.jpg%3Fv%3D1796902646401&w=3840",
+      "alt": "Букет 1511",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "buket-1694-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_2012.jpg%3Fv%3D1797033077445&w=3840",
+      "alt": "Букет 1694",
+      "approved": true,
+      "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
+      "referenceRemote": true
+    },
+    {
+      "id": "buket-1022-main",
+      "path": "https://zeroflowers.ru/_next/image?q=80&url=%2Fapi%2Fmedia%2Ffile%2FIMG_7635.jpg%3Fv%3D1792538224922&w=3840",
+      "alt": "Букет 1022",
       "approved": true,
       "permission": "16.12.2026: основатель подтвердил наличие разрешения на использование фотографий, текстов, логотипа и дизайна ZERO FLOWERS. Публикация отдельно согласуется.",
       "referenceRemote": true
