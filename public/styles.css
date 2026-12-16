@@ -37,3 +37,49 @@ html{font-family:Inter,Arial,system-ui,sans-serif;color:var(--ink);background:#f
 
 /* Founder annotations 16.12.2026: clean delivery cards, seasonal corner hats, real category photos. */
 .steps .delivery-step{position:relative;overflow:visible;padding:22px;min-height:125px}.steps .delivery-step h3{margin:0 0 8px}.steps .delivery-step p{margin:0}.delivery-santa-hat{position:absolute;top:-25px;left:-12px;width:62px;height:49px;transform:rotate(-17deg);pointer-events:none;z-index:1;filter:drop-shadow(0 2px 2px #36101622)}.delivery-santa-hat svg{display:block;width:100%;height:100%}.steps:has(.delivery-santa-hat){row-gap:30px;margin-top:20px}.categories .category-photo-link{display:block;min-width:0;border-radius:10px;overflow:hidden}.categories .category-photo-link .media-photo{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;border-radius:10px;background:#f1eee9}.categories .tile{padding:7px;gap:6px}.categories .chip-link{display:flex;align-items:center;justify-content:center;min-height:42px}@media(max-width:700px){.steps .delivery-step{padding:15px 12px;min-height:110px}.delivery-santa-hat{width:46px;height:37px;top:-19px;left:-7px}.steps:has(.delivery-santa-hat){row-gap:23px;margin-top:16px}.categories .tile{padding:5px}.categories .chip-link{min-height:36px}}
+
+/* Founder annotations: aligned purchase controls, fresh green palette, breathing room and warm festive delivery glow. */
+:root{--purchase-green:#80ca98;--purchase-hover:#69ba84;--purchase-ink:#173e28;--choice-green:#e8f7ed;--choice-border:#8bc49e;--choice-selected:#b3e4c0;--choice-ink:#205336}
+.product-tile,.flower-tile{min-width:0}
+.product-tile .card-photo .placeholder{aspect-ratio:3/4}
+.product-pricing{min-width:0}
+.product-pricing>.muted{margin:4px 3px 0;font-size:.74rem;line-height:1.35}
+.product-tile .product-options{align-content:start;align-items:flex-start;min-block-size:70px}
+.product-tile>.qty{margin-top:auto;align-self:start}
+.product-tile>.product-add,.product-tile>.product-favorite{width:100%;min-height:44px;white-space:normal}
+.tile .product-options button,.tile .flower-options button{background:var(--choice-green);border:1px solid var(--choice-border);color:var(--choice-ink);font-weight:600;min-width:34px}
+.tile .product-options button[aria-pressed=true],.tile .flower-options button[aria-pressed=true]{background:var(--choice-selected);border-color:#4b9b66;color:#153f27;box-shadow:inset 0 0 0 1px #4b9b66;font-weight:700}
+.tile .product-options button:not(:disabled):hover,.tile .flower-options button:not(:disabled):hover{background:#d0efd9;border-color:#4b9b66}
+.tile .qty input,.tile .qty button{background:var(--choice-green);color:var(--choice-ink);border:1px solid #c1e3cc;font-weight:600}
+.tile .qty button:not(:disabled):hover{background:var(--choice-selected);border-color:#78b88d}
+.tile>button.product-add,.tile>button.flower-add,.summary>button{background:var(--purchase-green);border:1px solid #67b981;color:var(--purchase-ink);font-size:.95rem;font-weight:700;min-height:44px;transition:background .16s ease,border-color .16s ease}
+.tile>button.product-add:not(:disabled):hover,.tile>button.flower-add:not(:disabled):hover,.summary>button:not(:disabled):hover{background:var(--purchase-hover);border-color:#4c9f69}
+.tile>button.product-favorite{background:#fff;border:1px solid var(--choice-border);color:var(--choice-ink);font-weight:600}
+.tile>button.product-favorite[aria-pressed=true]{background:var(--choice-selected);border-color:#4b9b66}
+.tile>button.product-favorite:hover{background:var(--choice-green)}
+/* All seven rows are shared across cards in each grid row: photo, title, price, variants, quantity, buy, favorite. */
+@supports(grid-template-rows:subgrid){
+  .grid>.product-tile{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:subgrid;grid-row:span 7;row-gap:9px;align-items:start}
+  .grid>.product-tile>.product-options{min-block-size:0;align-self:start}
+  .grid>.product-tile>.qty{margin-top:0;align-self:end}
+  .grid>.product-tile>.product-add,.grid>.product-tile>.product-favorite{height:100%;align-self:stretch}
+}
+.flower-tile>.flower-options{margin-top:auto;align-content:start}
+.flower-tile>.flower-add{width:100%}
+.constructor-search{margin:24px 0 16px}
+.constructor-filters{margin:0 0 26px;gap:8px;align-items:center}
+.constructor-filters+.split{margin-top:0}
+.delivery-zone{position:relative;min-width:0;transition:background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.delivery-zones-winter>.delivery-zone{isolation:isolate}
+@media(hover:hover){
+  .delivery-zones-winter>.delivery-zone:hover{background:radial-gradient(ellipse at 50% 0%,#fff0bd 0%,#fff9e8 43%,#fffefa 100%);border-color:#e2b95d;box-shadow:0 0 0 1px #f4d28a,0 0 22px 4px #f0c05e70,inset 0 0 24px #ffdf894d}
+}
+.delivery-zones-winter>.delivery-zone:active,.delivery-zones-winter>.delivery-zone:focus-within{background:radial-gradient(ellipse at 50% 0%,#fff0bd 0%,#fff9e8 43%,#fffefa 100%);border-color:#e2b95d;box-shadow:0 0 0 1px #f4d28a,0 0 18px 3px #f0c05e60}
+@media(max-width:700px){
+  .product-tile .product-options{min-block-size:94px}
+  .tile .product-options button,.tile .flower-options button{min-width:28px;min-height:30px}
+  .tile>button.product-add,.tile>button.flower-add,.tile>button.product-favorite,.summary>button{font-size:.8rem;min-height:40px;padding-inline:5px}
+  .constructor-search{margin:20px 0 13px}.constructor-filters{margin-bottom:20px;gap:6px}
+  @supports(grid-template-rows:subgrid){.grid>.product-tile{row-gap:6px}.grid>.product-tile>.product-options{min-block-size:0}}
+}
+@media(prefers-reduced-motion:reduce){.delivery-zone,.tile>button.product-add,.tile>button.flower-add,.summary>button{transition:none}}
